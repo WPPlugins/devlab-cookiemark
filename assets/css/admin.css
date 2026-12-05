@@ -1,0 +1,156 @@
+/* DevLab Cookiemark: admin styles. Scoped to .devlab-lgpd-wrap. */
+
+.devlab-lgpd-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 24px;
+	align-items: start;
+	max-width: 1180px;
+}
+
+@media (max-width: 1100px) {
+	.devlab-lgpd-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.devlab-lgpd-scope {
+	margin: 12px 0 16px;
+}
+
+/* Live preview. The colours arrive as CSS variables on #devlab-lgpd-preview. */
+
+.devlab-lgpd-preview {
+	display: flex;
+	flex-direction: column;
+	max-width: 640px;
+	margin: 0 0 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	overflow: hidden;
+	background: #fff;
+	pointer-events: none;
+	user-select: none;
+}
+
+.devlab-lgpd-preview--top .devlab-lgpd-preview__bar {
+	order: -1;
+}
+
+.devlab-lgpd-preview__page {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	min-height: 96px;
+	padding: 16px;
+}
+
+.devlab-lgpd-preview__line {
+	display: block;
+	height: 8px;
+	border-radius: 4px;
+	background: #dcdcde;
+}
+
+.devlab-lgpd-preview__line--short {
+	width: 60%;
+}
+
+.devlab-lgpd-preview__bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px 14px;
+	padding: 10px 14px;
+	background: var(--devlab-lgpd-bg, #111827);
+	color: var(--devlab-lgpd-text, #f9fafb);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.devlab-lgpd-preview__text {
+	flex: 1 1 220px;
+	margin: 0;
+}
+
+.devlab-lgpd-preview__text a {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.devlab-lgpd-preview__text a[hidden] {
+	display: none;
+}
+
+.devlab-lgpd-preview__button {
+	flex: 0 0 auto;
+	padding: 7px 16px;
+	border-radius: 4px;
+	background: var(--devlab-lgpd-button, #60a5fa);
+	color: var(--devlab-lgpd-button-text, #111827);
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.devlab-lgpd-contrast {
+	margin: 0 0 10px;
+}
+
+.devlab-lgpd-contrast:not(:empty) {
+	padding: 8px 12px;
+	border-left: 4px solid #dba617;
+	background: #fff;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+/* Portfolio box. */
+
+.devlab-lgpd-portfolio {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px;
+}
+
+.devlab-lgpd-portfolio__title {
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 14px;
+}
+
+.devlab-lgpd-portfolio__icon {
+	flex: 0 0 40px;
+	width: 40px;
+	height: 40px;
+}
+
+.devlab-lgpd-portfolio__note {
+	margin: 12px 0 0;
+	color: #646970;
+	font-size: 12px;
+}
+
+/* Featured card. */
+
+.devlab-lgpd-feature {
+	margin: 0 0 12px;
+	padding: 14px;
+	background: #f6f9fc;
+	border: 1px solid #2271b1;
+	border-radius: 6px;
+}
+
+.devlab-lgpd-feature__headline {
+	margin: 8px 0 4px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.devlab-lgpd-feature__text {
+	margin: 0 0 12px;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.5;
+}
